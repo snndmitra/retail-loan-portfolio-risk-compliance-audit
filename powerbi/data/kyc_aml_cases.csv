@@ -1,0 +1,150 @@
+﻿Case_ID,Customer_ID,Loan_ID,Case_Date,Case_Type,Trigger,Severity,Case_Status,Resolution_Date,Regulatory_Indicator,STR_Recommended
+CASE000001,CUST00089,LN000489,2025-07-16,Document Exception,Adverse media,Low,Escalated,,,N
+CASE000002,CUST00030,LN000472,2025-11-17,AML Alert,Multiple failed EMIs,Critical,Closed,2025-11-24,FRAUD,Y
+CASE000003,CUST00286,LN000221,2025-09-23,KYC Review,High value disbursement,High,Closed,2025-10-18,KYC,N
+CASE000004,CUST00316,LN000359,2025-08-26,KYC Review,PEP match,Critical,Pending Documents,,AML,N
+CASE000005,CUST00022,LN000405,2026-04-30,Fraud Review,High value disbursement,,Escalated,,KYC,N
+CASE000006,CUST00108,LN000284,2026-02-03,Document Exception,Address mismatch,Medium,Open,,,N
+CASE000007,CUST00325,LN000161,2025-05-12,Credit Risk Review,KYC expired,Critical,Closed,2025-05-08,KYC,N
+CASE000008,CUST00347,LN000168,2025-12-18,Fraud Review,Frequent bounce,Low,Escalated,,KYC,N
+CASE000009,CUST00029,LN000447,2026-02-25,Fraud Review,High cash repayment,Critical,Closed,2026-03-28,FRAUD,N
+CASE000010,CUST00172,LN000479,2025-06-19,Credit Risk Review,PEP match,Critical,In Review,,FRAUD,N
+CASE000011,CUST00216,LN000083,2026-01-23,KYC Review,High value disbursement,Medium,In Review,,AML,N
+CASE000012,CUST00031,LN000478,2025-07-30,Credit Risk Review,High value disbursement,,Pending Documents,,AML,N
+CASE000013,CUST00098,LN000263,2025-05-05,Document Exception,Adverse media,Medium,In Review,,CREDIT,N
+CASE000015,CUST00103,LN000176,2025-11-04,AML Alert,Frequent bounce,,Closed,2025-12-16,AML,N
+CASE000016,CUST00204,LN000276,2025-12-31,KYC Review,Frequent bounce,,Pending Documents,,FRAUD,N
+CASE000017,CUST00300,LN000142,2025-09-14,Document Exception,Adverse media,Medium,Pending Documents,,KYC,N
+CASE000018,CUST00151,LN000467,2025-10-30,Credit Risk Review,Address mismatch,High,Open,,FRAUD,N
+CASE000020,CUST00246,LN000129,2025-09-22,Fraud Review,High value disbursement,Medium,Open,,,N
+CASE000021,CUST00101,LN000040,2025-07-06,KYC Review,High value disbursement,Critical,Closed,2025-07-13,AML,N
+CASE000022,CUST00168,LN000053,2026-04-09,Credit Risk Review,KYC expired,Low,Open,,KYC,N
+CASE000023,CUST_BAD,LN000422,2026-03-16,AML Alert,Unusual prepayment,,Open,,KYC,N
+CASE000024,CUST00023,LN000156,2025-12-20,Fraud Review,Unusual prepayment,Medium,Pending Documents,,AML,N
+CASE000025,CUST00171,LN000259,2025-05-10,Document Exception,Adverse media,Low,Closed,2025-07-07,,N
+CASE000026,CUST00117,LN000070,2026-01-02,AML Alert,Frequent bounce,Medium,In Review,,FRAUD,N
+CASE000028,CUST00007,LN000208,2025-05-27,Credit Risk Review,PEP match,,Open,,KYC,N
+CASE000029,CUST00197,LN000248,2026-01-16,Credit Risk Review,High value disbursement,Medium,Open,,,N
+CASE000031,CUST00267,LN000035,2025-09-06,Document Exception,Frequent bounce,Low,Open,,AML,N
+CASE000032,CUST00306,LN000286,2025-10-08,Document Exception,High value disbursement,Critical,Open,,FRAUD,N
+CASE000033,CUST00084,LN000217,2025-12-13,KYC Review,Adverse media,Low,Pending Documents,,AML,N
+CASE000034,CUST00284,LN000128,2026-02-06,Credit Risk Review,KYC expired,Low,In Review,,AML,N
+CASE000035,CUST00213,LN000325,2025-06-16,KYC Review,High cash repayment,High,Closed,2025-06-12,FRAUD,N
+CASE000036,CUST00238,LN000267,2025-06-19,AML Alert,Multiple failed EMIs,,Closed,2025-07-14,CREDIT,N
+CASE000037,CUST00102,LN000110,2025-09-15,Fraud Review,High cash repayment,High,In Review,,FRAUD,N
+CASE000038,CUST00356,LN000201,2025-12-31,Document Exception,KYC expired,High,Pending Documents,,KYC,N
+CASE000039,CUST00291,LN000473,2025-06-10,Credit Risk Review,KYC expired,High,Closed,2025-07-14,KYC,N
+CASE000040,CUST00194,LN000409,2026-04-23,AML Alert,High value disbursement,Medium,In Review,,,N
+CASE000041,CUST00295,LN000069,,Document Exception,KYC expired,,In Review,,FRAUD,N
+CASE000042,CUST00150,LN000027,2025-07-06,Fraud Review,High value disbursement,Medium,Pending Documents,,,N
+CASE000044,CUST00044,LN000408,2026-02-08,Credit Risk Review,Frequent bounce,Low,Escalated,,,N
+CASE000045,CUST00079,LN000464,2025-08-23,Credit Risk Review,Adverse media,Critical,In Review,,,N
+CASE000046,CUST00323,LN000288,2025-06-07,Document Exception,Multiple failed EMIs,High,Escalated,,AML,N
+CASE000047,CUST00005,LN000167,2025-07-06,Document Exception,PEP match,High,Closed,2025-07-10,AML,N
+CASE000048,CUST00015,LN000465,2025-11-03,Fraud Review,Adverse media,High,Pending Documents,,CREDIT,N
+CASE000049,CUST00039,LN000184,2025-05-19,Fraud Review,Unusual prepayment,Critical,Open,,CREDIT,N
+CASE000050,CUST00326,LN000374,2025-12-08,Credit Risk Review,Unusual prepayment,Low,Open,,AML,N
+CASE000051,CUST00003,LN000258,2026-04-29,Credit Risk Review,High value disbursement,Medium,Escalated,,FRAUD,N
+CASE000052,CUST00264,LN000280,2025-11-28,Fraud Review,PEP match,Critical,Open,,AML,N
+CASE000053,CUST00045,LN000017,2026-03-09,Fraud Review,KYC expired,Medium,Escalated,,,N
+CASE000055,CUST00223,LN000194,2025-11-16,KYC Review,High value disbursement,High,Pending Documents,,FRAUD,N
+CASE000056,CUST00109,LN000068,2025-12-10,Credit Risk Review,Unusual prepayment,,Pending Documents,,AML,N
+CASE000057,CUST00082,LN000443,2025-07-12,Document Exception,Unusual prepayment,,Pending Documents,,FRAUD,N
+CASE000058,CUST00334,LN000308,2026-02-16,AML Alert,KYC expired,,Escalated,,,N
+CASE000059,CUST00339,LN000034,2025-08-19,Credit Risk Review,Adverse media,,Escalated,,CREDIT,N
+CASE000064,CUST00242,LN000172,2025-06-24,KYC Review,High value disbursement,,In Review,,CREDIT,N
+CASE000065,CUST00260,LN000337,2025-05-16,Fraud Review,Multiple failed EMIs,Low,Escalated,,,N
+CASE000066,CUST00270,LN000105,2025-06-27,Credit Risk Review,KYC expired,High,Pending Documents,,CREDIT,N
+CASE000067,CUST00073,LN000355,2025-07-06,Document Exception,Multiple failed EMIs,Medium,In Review,,CREDIT,N
+CASE000068,CUST00064,LN000344,2025-06-28,KYC Review,High value disbursement,Critical,Open,,KYC,N
+CASE000069,CUST00263,LN000087,2025-10-31,KYC Review,Adverse media,Medium,Open,,,N
+CASE000070,CUST00047,LN000299,2025-11-10,Fraud Review,Address mismatch,Medium,Closed,2025-12-08,FRAUD,N
+CASE000071,CUST00068,LN000356,2025-07-01,KYC Review,Frequent bounce,Medium,Pending Documents,,KYC,N
+CASE000072,CUST00111,LN000265,2025-06-12,KYC Review,Unusual prepayment,Low,In Review,,AML,N
+CASE000074,CUST00254,LN000396,2025-12-29,AML Alert,High cash repayment,,Escalated,,KYC,N
+CASE000075,CUST00161,LN000486,2026-02-01,KYC Review,Frequent bounce,,In Review,,AML,N
+CASE000077,CUST00269,LN000343,2025-06-16,Document Exception,KYC expired,Low,Open,,FRAUD,N
+CASE000078,CUST00195,LN000141,2025-08-18,KYC Review,PEP match,Low,Pending Documents,,AML,N
+CASE000079,CUST00239,LN000347,2026-01-13,Credit Risk Review,Unusual prepayment,Low,In Review,,,N
+CASE000080,CUST00314,LN000363,2025-08-19,AML Alert,PEP match,Medium,In Review,,,N
+CASE000081,CUST00227,LN000025,2025-06-13,Credit Risk Review,Address mismatch,Medium,Pending Documents,,FRAUD,N
+CASE000082,CUST00191,LN000090,2026-03-14,Fraud Review,High cash repayment,Critical,Open,,AML,N
+CASE000083,CUST00008,LN000138,2025-09-08,Fraud Review,KYC expired,Critical,Closed,2025-10-16,AML,N
+CASE000084,CUST00121,LN000023,2026-03-08,AML Alert,Unusual prepayment,High,Closed,2026-04-20,,N
+CASE000085,CUST00144,LN000147,2025-10-30,Credit Risk Review,KYC expired,,Closed,2025-12-20,FRAUD,N
+CASE000086,CUST00218,LN000348,2025-09-13,Credit Risk Review,Adverse media,Critical,In Review,,FRAUD,N
+CASE000087,CUST00207,LN000155,2025-11-25,Fraud Review,Unusual prepayment,High,Escalated,,FRAUD,N
+CASE000088,CUST00226,LN000455,2025-11-29,Fraud Review,High cash repayment,High,Open,,AML,N
+CASE000091,CUST00329,LN000132,2026-02-05,Credit Risk Review,Adverse media,Low,In Review,,AML,N
+CASE000093,CUST00212,LN000483,2025-09-23,AML Alert,Frequent bounce,Medium,In Review,,CREDIT,N
+CASE000094,CUST00120,LN000116,2026-02-08,KYC Review,High value disbursement,Low,Pending Documents,,FRAUD,N
+CASE000095,CUST00355,LN000457,2025-09-30,AML Alert,Unusual prepayment,Medium,Open,,KYC,N
+CASE000098,CUST00009,LN000097,2025-07-16,Fraud Review,Adverse media,Low,Pending Documents,,,N
+CASE000099,CUST00309,LN000095,2026-02-14,Credit Risk Review,Multiple failed EMIs,Medium,Open,,AML,N
+CASE000100,CUST00129,LN000099,2026-02-21,Credit Risk Review,High value disbursement,Medium,Open,,FRAUD,N
+CASE000102,CUST00230,LN000222,2026-04-05,AML Alert,KYC expired,High,Open,,AML,N
+CASE000103,CUST00126,LN000334,2026-01-30,KYC Review,Multiple failed EMIs,Critical,Escalated,,AML,N
+CASE000104,CUST00043,LN000044,2025-07-15,Fraud Review,Unusual prepayment,Critical,Pending Documents,,KYC,N
+CASE000107,CUST00237,LN000123,2025-06-05,AML Alert,Multiple failed EMIs,,Closed,2025-07-27,FRAUD,N
+CASE000108,CUST00211,LN000444,2026-01-04,KYC Review,Frequent bounce,Medium,Open,,AML,N
+CASE000110,CUST00259,LN000195,2026-01-01,Fraud Review,Adverse media,Low,Closed,2025-12-31,AML,N
+CASE000111,CUST00298,LN000082,2025-07-10,AML Alert,Adverse media,High,Closed,2025-08-24,KYC,Y
+CASE000112,CUST00141,LN000048,2025-10-23,Credit Risk Review,Unusual prepayment,,Open,,AML,N
+CASE000115,CUST00272,LN000134,2025-10-25,Credit Risk Review,PEP match,,Escalated,,KYC,N
+CASE000116,CUST00344,LN000475,2026-04-10,AML Alert,Multiple failed EMIs,High,Pending Documents,,KYC,N
+CASE000119,CUST00167,LN000174,2025-11-01,Document Exception,Frequent bounce,Medium,Escalated,,FRAUD,N
+CASE000120,CUST00328,LN000295,2025-12-18,AML Alert,PEP match,High,Closed,2026-01-02,CREDIT,N
+CASE000121,CUST00293,LN000264,2025-07-05,Fraud Review,High value disbursement,,Closed,2025-07-07,CREDIT,N
+CASE000123,CUST00221,LN000056,2025-06-26,AML Alert,KYC expired,Medium,Closed,2025-08-12,AML,N
+CASE000124,CUST00342,LN000011,2026-02-14,Document Exception,Multiple failed EMIs,High,Pending Documents,,CREDIT,N
+CASE000125,CUST00124,LN000029,2026-01-16,AML Alert,PEP match,Low,Pending Documents,,KYC,N
+CASE000126,CUST00210,LN000414,2025-12-11,KYC Review,Adverse media,,Escalated,,KYC,N
+CASE000127,CUST00001,LN000253,2025-08-02,KYC Review,Frequent bounce,Critical,Pending Documents,,FRAUD,N
+CASE000129,CUST00087,LN000271,2025-10-02,Fraud Review,PEP match,,Open,,AML,N
+CASE000130,CUST00147,LN000500,2025-07-12,AML Alert,High cash repayment,Critical,Closed,2025-07-28,CREDIT,Y
+CASE000132,CUST00209,LN000049,2025-08-04,Credit Risk Review,High cash repayment,Medium,Escalated,,KYC,N
+CASE000137,CUST00253,LN000075,2026-03-29,Fraud Review,Adverse media,Low,In Review,,CREDIT,N
+CASE000138,CUST00092,LN000019,2025-05-04,Credit Risk Review,KYC expired,Medium,Open,,FRAUD,N
+CASE000140,CUST00069,LN000393,2025-09-28,AML Alert,Unusual prepayment,Medium,Closed,2025-10-15,CREDIT,N
+CASE000141,CUST00065,LN000493,2026-02-11,KYC Review,KYC expired,Medium,Open,,AML,N
+CASE000142,CUST00037,LN000213,2025-09-25,Fraud Review,Frequent bounce,High,Closed,2025-10-11,AML,N
+CASE000144,CUST00235,LN000291,2026-04-14,AML Alert,Multiple failed EMIs,,Escalated,,FRAUD,N
+CASE000146,CUST00142,LN000126,2026-03-05,Credit Risk Review,PEP match,Medium,Closed,2026-03-21,CREDIT,N
+CASE000147,CUST00251,LN000480,2025-09-03,Fraud Review,Adverse media,Critical,Closed,2025-09-30,FRAUD,N
+CASE000148,CUST00240,LN000220,2025-11-06,Credit Risk Review,KYC expired,Low,In Review,,FRAUD,N
+CASE000150,CUST00086,LN000371,2026-01-09,Credit Risk Review,KYC expired,Critical,Escalated,,,N
+CASE000152,CUST00202,LN000104,2025-06-09,Fraud Review,High value disbursement,Critical,Open,,KYC,N
+CASE000154,CUST00184,LN000313,2026-02-07,Document Exception,Address mismatch,Low,Open,,KYC,N
+CASE000156,CUST00099,LN000336,2026-03-30,KYC Review,High value disbursement,,Closed,2026-05-01,KYC,N
+CASE000159,CUST00133,LN000383,2025-09-08,Credit Risk Review,High value disbursement,Medium,Pending Documents,,FRAUD,N
+CASE000160,CUST00229,LN000436,2025-09-21,Credit Risk Review,Adverse media,Medium,Pending Documents,,KYC,N
+CASE000166,CUST00359,LN000197,2025-09-22,Document Exception,PEP match,Medium,In Review,,KYC,N
+CASE000168,CUST00104,LN000233,2025-05-23,AML Alert,Unusual prepayment,Low,In Review,,CREDIT,N
+CASE000170,CUST00024,LN000324,2026-02-26,Credit Risk Review,Frequent bounce,Low,Closed,2026-04-16,CREDIT,N
+CASE000173,CUST00305,LN000439,2025-09-22,KYC Review,Frequent bounce,Medium,Open,,,N
+CASE000175,CUST00222,LN000303,,KYC Review,Frequent bounce,Critical,Escalated,,CREDIT,N
+CASE000176,CUST00170,LN000290,2025-12-02,KYC Review,Multiple failed EMIs,Critical,Closed,2025-12-27,,N
+CASE000178,CUST00091,LN000119,2026-02-27,Document Exception,Address mismatch,High,In Review,,CREDIT,N
+CASE000182,CUST00322,LN000362,2026-01-20,KYC Review,Frequent bounce,High,Escalated,,CREDIT,N
+CASE000185,CUST00173,LN000139,2025-06-02,Credit Risk Review,PEP match,Low,In Review,,CREDIT,N
+CASE000187,CUST00004,LN000055,2025-06-11,AML Alert,KYC expired,,Pending Documents,,KYC,N
+CASE000189,CUST00358,LN000435,2025-09-04,Credit Risk Review,Frequent bounce,Critical,Escalated,,CREDIT,N
+CASE000190,CUST00060,LN000384,2026-02-25,Fraud Review,PEP match,Medium,Closed,2026-03-03,CREDIT,N
+CASE000191,CUST00115,LN000407,2025-08-24,Fraud Review,High value disbursement,Medium,Open,,,N
+CASE000193,CUST00077,LN000033,2025-08-08,AML Alert,Multiple failed EMIs,High,Escalated,,AML,N
+CASE000196,CUST00261,LN000162,2025-05-03,Credit Risk Review,High value disbursement,,In Review,,,N
+CASE000197,CUST00110,LN000091,2026-02-24,Credit Risk Review,High value disbursement,High,Pending Documents,,KYC,N
+CASE000199,CUST00062,LN000354,2025-07-25,Fraud Review,Multiple failed EMIs,High,Closed,2025-09-19,AML,N
+CASE000200,CUST00132,LN000428,2025-12-17,KYC Review,KYC expired,Low,Escalated,,,N
+CASE000207,CUST00169,LN000298,2026-03-18,KYC Review,Adverse media,High,Pending Documents,,KYC,N
+CASE000212,CUST00182,LN000244,2026-04-03,AML Alert,Frequent bounce,,Escalated,,,N
+CASE000214,CUST00248,LN000385,2025-10-02,Fraud Review,PEP match,Critical,In Review,,FRAUD,N
+CASE000215,CUST00085,LN000207,2025-12-08,AML Alert,PEP match,Low,Closed,2025-12-28,,N
+CASE000217,CUST00271,LN000144,2025-05-19,Fraud Review,PEP match,Low,In Review,,AML,N
+CASE000226,CUST00155,LN000255,2025-09-27,Credit Risk Review,Address mismatch,Critical,Closed,2025-10-31,FRAUD,N
+CASE000227,CUST00049,LN000262,2025-05-09,Credit Risk Review,KYC expired,,In Review,,CREDIT,N
+CASE000228,CUST00340,LN000257,2026-04-17,AML Alert,Unusual prepayment,Critical,Closed,2026-05-29,CREDIT,N
+CASE000230,CUST00343,LN000236,2026-04-21,Credit Risk Review,PEP match,Low,In Review,,KYC,N
+CASE000234,CUST00113,LN000309,2025-06-21,Fraud Review,PEP match,,In Review,,AML,N
+CASE000236,CUST00093,LN000177,2025-09-13,AML Alert,Unusual prepayment,,Escalated,,AML,N
+CASE000239,CUST00014,LN000372,2026-04-01,Document Exception,Address mismatch,Critical,Escalated,,AML,N

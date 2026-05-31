@@ -1,0 +1,17 @@
+﻿Branch_ID,Branch_Name,City,State,Region,Branch_Type,Active_Flag
+BR001,Bengaluru City,Bengaluru,Karnataka,South,Metro,Y
+BR002,Mumbai City,Mumbai,Maharashtra,West,Urban,N
+BR003,Pune Central,Pune,Maharashtra,West,Urban,Y
+BR004,Kolkata South,Kolkata,West Bengal,East,Metro,Y
+BR005,Hyderabad North,Hyderabad,Telangana,South,Semi-Urban,Y
+BR006,Chennai Main,Chennai,Tamil Nadu,South,Metro,Y
+BR007,Delhi Camp,Delhi,Delhi,North,Rural,Y
+BR008,Gurugram North,Gurugram,Haryana,North,Urban,Y
+BR009,Ahmedabad Main,Ahmedabad,Gujarat,West,Urban,N
+BR010,Jaipur Central,Jaipur,Rajasthan,North,Semi-Urban,Y
+BR011,Lucknow Camp,Lucknow,Uttar Pradesh,North,Semi-Urban,Y
+BR012,Bhubaneswar City,Bhubaneswar,Odisha,East,Semi-Urban,Y
+BR013,Kochi North,Kochi,Kerala,South,Urban,Y
+BR014,Indore Central,Indore,Madhya Pradesh,Central,Rural,N
+BR015,Patna Central,Patna,Bihar,East,Metro,N
+BR999,Unknown Legacy Branch,,,Missing,Urban,Y

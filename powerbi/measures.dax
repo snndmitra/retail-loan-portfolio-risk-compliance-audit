@@ -1,0 +1,35 @@
+-- Core measures for the Retail Loan Portfolio Risk & Compliance Audit report.
+
+Total Outstanding = SUM(model_base[Outstanding_Num])
+
+NPA Exposure =
+CALCULATE([Total Outstanding], model_base[DPD_Bucket] = "NPA")
+
+NPA Ratio = DIVIDE([NPA Exposure], [Total Outstanding])
+
+SMA Exposure =
+CALCULATE(
+    [Total Outstanding],
+    model_base[DPD_Bucket] IN {"SMA-0", "SMA-1", "SMA-2"}
+)
+
+Provision Estimate = SUM(model_base[Provision_Amount])
+
+Open AML Loans =
+CALCULATE(DISTINCTCOUNT(model_base[Loan_ID]), model_base[AML_Open_Count] > 0)
+
+Expired KYC Loans =
+CALCULATE(DISTINCTCOUNT(model_base[Loan_ID]), model_base[KYC_Status] = "EXPIRED")
+
+High Risk Exceptions =
+CALCULATE(DISTINCTCOUNT(model_base[Loan_ID]), model_base[Risk_Score] >= 50)
+
+Exception Loans = DISTINCTCOUNT(exception_register[Loan_ID])
+
+Exception Exposure = SUM(exception_register[Outstanding_Num])
+
+Open Compliance Cases =
+CALCULATE(
+    DISTINCTCOUNT(kyc_aml_cases[Case_ID]),
+    kyc_aml_cases[Case_Status] <> "Closed"
+)
